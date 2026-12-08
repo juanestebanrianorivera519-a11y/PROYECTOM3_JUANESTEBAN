@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Chat con Deadpool</title>
+        <link rel="stylesheet" href="styles.css">
+    </head>
+    <body>
+        <header>
+            <nav>
+                <a href="/home" data-link>Home</a> 
+                <a href="/chat" data-link>Chat</a>
+                <a href="/about" data-link>About</a>
+            </nav>
+        </header>
+        <main>
+            <section id="view-home">
+                <h1>Chatea con Deadpool</h1>
+                <p>El mercenario bocazas que rompe la cuarta pared. Pregúntale lo que quieras, bajo tu propio riesgo.</p>
+                <a href="/chat" data-link>Empezar a chatear</a>
+            </section>
+            <section id="view-chat" hidden>
+                <h1>Chat</h1>
+                <div id="messages" aria-live="polite"></div>
+                <p id="typing" hidden>Deadpool está escribiendo...</p>
+                <p id="error" role="alert" hidden></p>
+                <form id="chat-form">
+                    <input id="message-input" type="text" placeholder="Escribe tu mensaje" aria-label="Mensaje" autocomplete="off" maxlength="500" required>
+                    <button type="submit">Enviar</button>
+                </form>
+            </section>
+            <section id="view-about" hidden>
+                <h1>Acerca del proyecto</h1>
+                <p>Prueba de concepto de un chat con inteligencia artificial, creada para ComicSansCon.</p>
+                <p>Deadpool es un personaje de Marvel, conocido por su humor y por hablarle directamente al público. Este es un proyecto educativo no oficial.</p>
+            </section>
+        </main>
+        <footer>
+            <p>Proyecto de Juan Esteban</p>
+        </footer>
+        <script type="module" src="app.js"></script>
+    </body>
+</html>
