@@ -1,3 +1,4 @@
+import "./chat.js";
 // Tabla de rutas: qué URL muestra qué sección del HTML
 const routes = {
   "/home": "view-home",
